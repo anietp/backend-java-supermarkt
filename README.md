@@ -19,8 +19,8 @@ Als de gebruiker meer wil kopen dan wat de winkel op voorraad heeft, dan kan dat
 
 | Klasse      | Attributen                                                                      | Methodes  |
 |-------------|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Product     | name, price, amount                                                             | constructor(name, price, amount)  |
-| SuperMarket | bread, fruit, cheese, toiletPaper                                               | constructor(bread, fruit, cheese, toiletPaper), buyBread(amount), buyFruit(amount), buycheese(amount), buyToilerPaper(amount), buyItem(product, amount) |
+| supermarket.Product     | name, price, amount                                                             | constructor(name, price, amount)  |
+| supermarket.SuperMarket | bread, fruit, cheese, toiletPaper                                               | constructor(bread, fruit, cheese, toiletPaper), buyBread(amount), buyFruit(amount), buycheese(amount), buyToilerPaper(amount), buyItem(product, amount) |
 | Customer    | name, supermarket                                                               | constructor(name), goToSupermarket(supermarket), buyItem(productName, amount)   |
 |Main| bread, fruit, cheese, toilerPaper, superMarket, customer, scanner, name, amount | main|
 
@@ -42,7 +42,7 @@ Maak een constructor waarin je deze attributen invult.
 Maak een `SuperMarket` klasse.  
 Deze klasse heeft de 4 attributen van het type `Product`.  
 
-De Producten die onze SuperMarket heeft, zijn:
+De Producten die onze supermarket.SuperMarket heeft, zijn:
 - bread
 - fruit
 - toiletPaper
@@ -82,13 +82,13 @@ Voor superMarket maak je een `goToSuperMarket` methode met een parameter van `Su
 
 
 ### Stap 6
-Verder heeft Customer een `buyItem` methode. Deze is anders dan de buyItem-methode in SuperMarket. 
+Verder heeft Customer een `buyItem` methode. Deze is anders dan de buyItem-methode in supermarket.SuperMarket. 
 
 Deze methode krijgt 2 parameters: 
 - productName
 - amount
 
-In de body schrijf je een `if-statment` met diverse `else if` branches waarin je checkt de `productName` overeen komt met een van je producten. Als dat zo is, dan roep je die buy-methode aan in je SuperMarket.
+In de body schrijf je een `if-statment` met diverse `else if` branches waarin je checkt de `productName` overeen komt met een van je producten. Als dat zo is, dan roep je die buy-methode aan in je supermarket.SuperMarket.
 
 __Bijvoorbeeld:__  
 - als productName gelijk is aan "bread"
@@ -99,7 +99,7 @@ __Bijvoorbeeld:__
 ### Stap 7
 Alles komt samen in de Main klasse.  
 Maak een `public static void main` methode, als die er nog niet is.  
-Maak de volgende Product instances: 
+Maak de volgende supermarket.Product instances: 
 - bread
 - fruit
 - cheese
